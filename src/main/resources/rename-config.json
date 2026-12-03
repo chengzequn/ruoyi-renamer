@@ -1,0 +1,24 @@
+{
+  "rootPath": ".",
+  "contentReplace": {
+    "cn.iocoder.yudao": "cn.hashcloud",
+    "cn.iocoder": "cn.hashcloud",
+    "yudao": "hashcloud",
+    "Yudao": "HashCloud",
+    "YuDao": "HashCloud",
+    "YUDAO": "HASHCLOUD",
+    "芋道": "哈希",
+    "芋道源码": "哈希"
+  },
+  "dirReplace": {
+    "cn/iocoder/yudao": "cn/hashcloud"
+  },
+  "textSuffix": [
+    ".java", ".xml", ".yaml", ".yml", ".sql", ".properties", ".md",
+     ".sh", ".vm", ".json", ".txt", ".py", ".imports",".mjs",
+      ".example",".conf","Dockerfile",".http"
+  ],
+  "skipDir": [
+    "target", ".git", ".idea", "node_modules"
+  ]
+}
